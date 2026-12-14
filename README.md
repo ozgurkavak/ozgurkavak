@@ -1,9 +1,9 @@
-<!-- Üst Karşılama Bannerı (Capsule Render) -->
+<!-- Top Welcome Banner (Capsule Render) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:38BDF8&height=200&section=header&text=Özgür%20Kavak&fontSize=48&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%2C%20Mobile%20%26%20Desktop%20Developer&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:38BDF8&height=180&section=header&text=%C3%96zg%C3%BCr%20Kavak&fontSize=46&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20Web,%20Mobile%20and%20Desktop%20Developer&descAlignY=62&descSize=17" width="100%" alt="Özgür Kavak Banner" />
 </div>
 
-<!-- Dinamik Yazı Efekti (Typing SVG) -->
+<!-- Dynamic Typing Effect (Typing SVG) -->
 <div align="center">
   <a href="https://github.com/ozgurkavak">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full-Stack+Web+%26+Mobile+App+Developer;Next.js+%E2%80%A2+React+Native+%E2%80%A2+TypeScript+%E2%80%A2+Supabase;Building+Scalable+SaaS+%26+Offline-First+Apps" alt="Typing SVG" />
@@ -12,7 +12,7 @@
 
 <br/>
 
-<!-- İletişim & Sosyal Bağlantı Rozetleri -->
+<!-- Contact & Social Badges -->
 <div align="center">
   <a href="https://zgravit.com" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-zgravit.com-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Website" />
@@ -27,21 +27,21 @@
 
 ---
 
-### 👨‍💻 Hakkımda
+### 👨‍💻 About Me
 
-- 🔭 **Ne Üzerine Çalışıyorum:** Modern web platformları, çevrimdışı öncelikli (offline-first) mobil uygulamalar ve işletmelere özel SaaS/CRM otomasyon sistemleri geliştiriyorum.
-- 🚀 **Öne Çıkan Projelerim:** 
-  - **ÇiftlikYönet:** React Native, Expo, SQLite ve ML Kit OCR destekli akıllı sürü ve çiftlik yönetim uygulaması.
-  - **Zorsan Motors DMS:** Next.js, Supabase ve Python FTP köprüsüyle çalışan bayi yönetim ve envanter senkronizasyon sistemi.
-- ⚡ **İlgi Alanlarım:** Full-stack mimari, yapay zeka destekli geliştirme iş akışları, OpenSCAD ile 3D elektronik devre tasarımı.
+- 🔭 **What I'm Working On:** Building modern full-stack web platforms, offline-first mobile applications, and custom SaaS/CRM automation systems for businesses.
+- 🚀 **Featured Projects:**
+  - **ÇiftlikYönet:** Smart herd and farm management mobile app powered by React Native, Expo, SQLite, and ML Kit OCR.
+  - **Zorsan Motors DMS:** Dealership management and inventory synchronization system built with Next.js, Supabase, and a Python FTP bridge.
+- ⚡ **Interests:** Full-stack architecture, AI-assisted development workflows, and 3D electronic circuit modeling with OpenSCAD.
 
 ---
 
-### 🛠️ Teknoloji Yığını (Tech Stack)
+### 🛠️ Tech Stack
 
 <div align="center">
 
-**Frontend & Mobil**  
+**Frontend & Mobile**  
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -50,7 +50,7 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-2B2E3A?style=for-the-badge&logo=electron&logoColor=9FEAF9)
 
-**Backend, Veritabanı & Altyapı**  
+**Backend, Database & Infrastructure**  
 ![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
@@ -62,7 +62,7 @@
 
 ---
 
-### 📊 GitHub İstatistikleri & Aktivite
+### 📊 GitHub Stats & Activity
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=ozgurkavak&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
@@ -73,7 +73,7 @@
   <img src="https://streak-stats.demolab.com?user=ozgurkavak&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
 
-<!-- Katkı Aktivite Grafiği -->
+<!-- Contribution Activity Graph -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ozgurkavak&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=38BDF8&point=F8FAFC" width="100%" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ozgurkavak&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=38BDF8&point=F8FAFC" width="100%" alt="Activity Graph" />
 </div>
